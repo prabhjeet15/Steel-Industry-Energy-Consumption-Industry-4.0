@@ -1,0 +1,22 @@
+Day,Shift,Recommended_Load,Rationale
+Mon,Night,Maximum_Load,"Night off-peak — lower CI, energy-intensive tasks"
+Mon,Morning,Medium_Load,Weekday morning peak — moderate loads only
+Mon,Evening,Light_Load,Weekday evening peak — light operations only
+Tue,Night,Maximum_Load,"Night off-peak — lower CI, energy-intensive tasks"
+Tue,Morning,Medium_Load,Weekday morning peak — moderate loads only
+Tue,Evening,Light_Load,Weekday evening peak — light operations only
+Wed,Night,Maximum_Load,"Night off-peak — lower CI, energy-intensive tasks"
+Wed,Morning,Medium_Load,Weekday morning peak — moderate loads only
+Wed,Evening,Light_Load,Weekday evening peak — light operations only
+Thu,Night,Maximum_Load,"Night off-peak — lower CI, energy-intensive tasks"
+Thu,Morning,Medium_Load,Weekday morning peak — moderate loads only
+Thu,Evening,Light_Load,Weekday evening peak — light operations only
+Fri,Night,Maximum_Load,"Night off-peak — lower CI, energy-intensive tasks"
+Fri,Morning,Medium_Load,Weekday morning peak — moderate loads only
+Fri,Evening,Light_Load,Weekday evening peak — light operations only
+Sat,Night,Maximum_Load,"Weekend — lowest grid CI, use for heavy production"
+Sat,Morning,Maximum_Load,"Weekend — lowest grid CI, use for heavy production"
+Sat,Evening,Maximum_Load,"Weekend — lowest grid CI, use for heavy production"
+Sun,Night,Maximum_Load,"Weekend — lowest grid CI, use for heavy production"
+Sun,Morning,Maximum_Load,"Weekend — lowest grid CI, use for heavy production"
+Sun,Evening,Maximum_Load,"Weekend — lowest grid CI, use for heavy production"
